@@ -1,4 +1,4 @@
-import profileImg from '../assets/harish.png'
+import profileImg from '../assets/Harishimg.png'
 export default function About() {
   return (
     <section id="about">
@@ -14,8 +14,8 @@ export default function About() {
           <div style={{ display:'flex', justifyContent:'center' }}>
             <div className="profile-photo-ring">
               <div className="profile-photo-inner">
-                <img src={profileImg} alt="Harish" style={{width: '150%',height: '125%',borderRadius: '50%',}} />
-                <svg viewBox="0 0 180 160" width="120%" height="100%" xmlns="">
+                <img src={profileImg} alt="Harish" style={{width: '100%', height: '100%', objectFit: 'cover', borderRadius: '50%',}} />
+                <svg viewBox="0 0 180 160" width="100%" height="100%" xmlns="">
                   <defs>
                     <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
                       <stop offset="0%" stopColor="#001828" />
@@ -60,7 +60,7 @@ export default function About() {
               &nbsp;&nbsp;<span className="tk">"phone"</span>: <span className="ts">"+91-6380240413"</span>,<br />
               &nbsp;&nbsp;<span className="tk">"location"</span>: <span className="ts">"Tiruvannamalai"</span>,<br />
               &nbsp;&nbsp;<span className="tk">"degree"</span>: <span className="ts">"BCA (2023–2026)"</span>,<br />
-              &nbsp;&nbsp;<span className="tk">"cgpa"</span>: <span className="tv">8.0</span>,<br />
+              &nbsp;&nbsp;<span className="tk">"cgpa"</span>: <span className="tv">8.2</span>,<br />
               &nbsp;&nbsp;<span className="tk">"github"</span>: <span className="ts">"Harishcodes"</span>,<br />
               &nbsp;&nbsp;<span className="tk">"available"</span>: <span className="tv">true</span><br />
               {'}'}<br />
@@ -76,7 +76,7 @@ export default function About() {
           <p>I'm a self-motivated learner who loves turning ideas into working products, actively looking for my first full-time or freelance opportunity.</p>
           <div className="about-stats">
             <div className="stat-card"><div className="stat-num">3+</div><div className="stat-label">Projects Built</div></div>
-            <div className="stat-card"><div className="stat-num">8.0</div><div className="stat-label">CGPA</div></div>
+            <div className="stat-card"><div className="stat-num">8.2</div><div className="stat-label">CGPA</div></div>
             <div className="stat-card"><div className="stat-num">1</div><div className="stat-label">Internship Done</div></div>
             <div className="stat-card"><div className="stat-num">2</div><div className="stat-label">Certifications</div></div>
           </div>

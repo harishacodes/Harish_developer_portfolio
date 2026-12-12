@@ -16,15 +16,6 @@ const EXP = [
   dot: 'var(--cyan)',
   glow: 'var(--cyan)',
 },
- {
-  date: 'Jun 2023 — Present',
-  role: 'Aspiring Full Stack Developer',
-  company: 'Shanmuga Industries Arts & Science College · India',
-  desc: 'Balancing academics with hands-on development, I focus on building impactful web applications. Created an AI chatbot powered by Gemini, a responsive personal portfolio, and a Flask-based expense tracker with analytics. Passionate about crafting scalable solutions using React and Node.js while maintaining a consistent 8.0 CGPA.',
-  techs: ['React.js','Tailwind CSS','Node.js','Python','Flask','Gemini AI','Figma'],
-  dot: 'var(--amber)',
-  glow: 'var(--amber)',
-},
 ]
 
 export default function Experience() {

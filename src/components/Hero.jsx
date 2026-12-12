@@ -18,6 +18,7 @@ export default function Hero() {
     timer = setTimeout(type, 600)
     return () => clearTimeout(timer)
   }, [])
+  
 
   // Particle canvas
   useEffect(() => {
@@ -76,6 +77,7 @@ export default function Hero() {
       </p>
       <div className="hero-cta">
         <a href="#projects" className="btn btn-primary">View Projects</a>
+        <a href="/Harish_Resume.pdf" download="Harish_Resume.pdf" className="btn btn-primary">Download Resume</a>
         <a href="#contact" className="btn btn-outline">Hire Me</a>
         <a href="https://github.com/harishacodes" target="_blank" rel="noreferrer" className="btn btn-outline">GitHub ↗</a>
         <a href="https://www.linkedin.com/in/harish-a-496753305/" target="_blank" rel="noreferrer" className="btn btn-outline">LinkedIn ↗</a>

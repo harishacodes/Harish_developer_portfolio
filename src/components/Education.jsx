@@ -18,11 +18,18 @@ export default function Education() {
         <div>
           <div className="edu-card">
             <div className="edu-tag">// Degree</div>
+            <div className="edu-degree">Master of Computer Applications (MCA)</div>
+            <div className="edu-college">Hindusthan College of Arts and Science</div>
+            <div className="edu-meta">📍 India · 2026 – 2028</div>
+            <div className="edu-cgpa">Pursuing</div>
+            <div className="edu-cgpa-label">Master's Degree</div>
+          </div>
+          <div className="edu-card">
+            <div className="edu-tag">// Degree</div>
             <div className="edu-degree">Bachelor of Computer Applications (BCA)</div>
             <div className="edu-college">Shanmuga Industries Arts &amp; Science College</div>
             <div className="edu-meta">📍 India · Jun 2023 – May 2026</div>
-            <div className="edu-meta" style={{ color:'var(--amber)', marginTop:'4px' }}>🎓 Final Year</div>
-            <div className="edu-cgpa">8.0</div>
+            <div className="edu-cgpa">8.2</div>
             <div className="edu-cgpa-label">CGPA / 10.0</div>
           </div>
           <div className="edu-card">
@@ -31,7 +38,7 @@ export default function Education() {
               {[
                 { href:'https://github.com/harishacodes', label:'⌥  github.com/Harishcodes' },
                 { href:'https://www.linkedin.com/in/harish-a-496753305/', label:'in  linkedin.com/in/HARISH_A' },
-                { href:'#', label:'🌐  Harishtech (Portfolio)' },
+                { href:'#', label:'🌐  Harishcodes (Portfolio)' },
               ].map(l => (
                 <a key={l.label} href={l.href} target="_blank" rel="noreferrer"
                   style={{ textDecoration:'none', color:'var(--white)', fontSize:'12.5px', transition:'color .2s' }}
