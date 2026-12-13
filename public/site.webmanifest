@@ -1,0 +1,16 @@
+{
+  "name": "Harish A — Full Stack Developer Portfolio",
+  "short_name": "Harish A",
+  "description": "Personal portfolio of Harish A, Full Stack Software Developer specializing in React.js, JavaScript, Python, Flask, Node.js, and AI web projects.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060608",
+  "theme_color": "#060608",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

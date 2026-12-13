@@ -4,7 +4,7 @@ const CIRC = 2 * Math.PI * 42
 
 const TABS = [
   {
-    key: 'frontend', label: '⚡ Frontend',
+    key: 'frontend', icon: '⚡', label: 'Frontend',
     skills: [
       { icon:'🌐', name:'HTML & CSS',    sub:'Core Web',      pct:92, cls:'rc-cyan'   },
       { icon:'⚡', name:'JavaScript',    sub:'ES6+',          pct:80, cls:'rc-pink'   },
@@ -15,7 +15,7 @@ const TABS = [
     ]
   },
   {
-    key: 'backend', label: '⚙ Backend',
+    key: 'backend', icon: '⚙', label: 'Backend',
     skills: [
       { icon:'🐍', name:'Python',        sub:'Flask/Scripts', pct:76, cls:'rc-amber'  },
       { icon:'🟢', name:'Node.js',       sub:'Server Side',   pct:68, cls:'rc-green'  },
@@ -26,7 +26,7 @@ const TABS = [
     ]
   },
   {
-    key: 'tools', label: '🛠 Tools & Design',
+    key: 'tools', icon: '🛠', label: 'Tools & Design',
     skills: [
       { icon:'🐙', name:'Git & GitHub', sub:'Version Control',pct:82, cls:'rc-pink'   },
       { icon:'🎨', name:'Figma',        sub:'UI Design',       pct:76, cls:'rc-purple' },
@@ -44,7 +44,7 @@ function RingCard({ icon, name, sub, pct, cls, animate }) {
   return (
     <div className={`ring-card ${cls}`}>
       <div className="ring-wrap">
-        <svg className="ring-svg" viewBox="0 0 96 96">
+        <svg className="ring-svg" viewBox="0 0 96 96" aria-hidden="true">
           <circle className="ring-track" cx="48" cy="48" r="42" />
           <circle
             className="ring-fill" cx="48" cy="48" r="42"
@@ -56,11 +56,11 @@ function RingCard({ icon, name, sub, pct, cls, animate }) {
           />
         </svg>
         <div className="ring-label">
-          <div className="ring-icon">{icon}</div>
+          <div className="ring-icon" aria-hidden="true">{icon}</div>
           <div className="ring-pct">{pct}%</div>
         </div>
       </div>
-      <div className="ring-name">{name}</div>
+      <h3 className="ring-name" style={{ fontWeight: 400 }}>{name}</h3>
       <div className="ring-sub">{sub}</div>
     </div>
   )
@@ -72,7 +72,15 @@ export default function Skills() {
   const ref = useRef(null)
 
   useEffect(() => {
-    const obs = new IntersectionObserver(([e]) => { if (e.isIntersecting) setAnimate(true) }, { threshold: 0 })
+    const obs = new IntersectionObserver(
+      ([e]) => {
+        if (e.isIntersecting) {
+          setAnimate(true)
+          obs.disconnect()
+        }
+      },
+      { threshold: 0 }
+    )
     if (ref.current) obs.observe(ref.current)
     return () => obs.disconnect()
   }, [])
@@ -86,27 +94,36 @@ export default function Skills() {
   const current = TABS.find(t => t.key === activeTab)
 
   return (
-    <section id="skills" ref={ref}>
+    <section id="skills" ref={ref} aria-labelledby="skills-heading">
       <div className="section-header">
-        <span className="section-num">03</span>
-        <h2 className="section-title">Skills</h2>
-        <div className="section-line"></div>
+        <span className="section-num" aria-hidden="true">03</span>
+        <h2 id="skills-heading" className="section-title">Skills</h2>
+        <div className="section-line" aria-hidden="true"></div>
       </div>
 
-      <div className="skill-tabs">
+      <div className="skill-tabs" role="tablist" aria-label="Skill categories">
         {TABS.map(t => (
-          <button key={t.key} className={`skill-tab${activeTab === t.key ? ' active' : ''}`} onClick={() => switchTab(t.key)}>
-            <span>{t.label}</span>
+          <button
+            key={t.key}
+            id={`tab-${t.key}`}
+            type="button"
+            role="tab"
+            aria-selected={activeTab === t.key}
+            aria-controls={`panel-${t.key}`}
+            className={`skill-tab${activeTab === t.key ? ' active' : ''}`}
+            onClick={() => switchTab(t.key)}
+          >
+            <span><span aria-hidden="true">{t.icon}</span> {t.label}</span>
           </button>
         ))}
       </div>
 
-      <div className="ring-grid">
+      <div id={`panel-${activeTab}`} className="ring-grid" role="tabpanel" aria-labelledby={`tab-${activeTab}`}>
         {current.skills.map(s => <RingCard key={s.name} {...s} animate={animate} />)}
       </div>
 
-      <div className="tech-cloud">
-        {PILLS.map(p => <div key={p} className="tc-pill"><span>{p}</span></div>)}
+      <div className="tech-cloud" role="list" aria-label="All technologies">
+        {PILLS.map(p => <span key={p} role="listitem" className="tc-pill">{p}</span>)}
       </div>
     </section>
   )

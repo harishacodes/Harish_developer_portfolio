@@ -1,0 +1,6 @@
+# robots.txt for Harish A Portfolio
+# Update VITE_SITE_URL in Vercel or seo.config.js after deployment
+User-agent: *
+Allow: /
+
+Sitemap: https://YOUR_PRODUCTION_DOMAIN/sitemap.xml
