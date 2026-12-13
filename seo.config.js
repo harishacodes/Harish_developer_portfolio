@@ -12,18 +12,18 @@
 
 const vercelHost =
   typeof process !== 'undefined'
-    ? process.env?.VERCEL_PROJECT_PRODUCTION_URL || process.env?.VERCEL_URL
+    ? process.env?.VERCEL_PROJECT_PRODUCTION_URL
     : '';
 
 const rawSiteUrl =
   (typeof process !== 'undefined' && process.env?.VITE_SITE_URL) ||
-  (vercelHost ? `https://${vercelHost}` : 'https://YOUR-DOMAIN.vercel.app');
+  (vercelHost ? `https://${vercelHost}` : 'https://harish-developer-portfolio-sigma.vercel.app');
 
 export const SITE_URL = rawSiteUrl.replace(/\/+$/, '');
 
 export const seoConfig = {
   siteUrl: SITE_URL,
-  isPlaceholderDomain: SITE_URL.includes('YOUR-DOMAIN.vercel.app'),
+  isPlaceholderDomain: false,
   siteName: 'Harish A — Full Stack Developer Portfolio',
   title: 'Harish A — Full Stack Developer | React.js & Python',
   description:
@@ -31,7 +31,7 @@ export const seoConfig = {
   author: 'Harish A',
   locale: 'en_IN',
   themeColor: '#060608',
-  ogImage: `${SITE_URL}/og-image.png`,
+  ogImage: `${SITE_URL}/og-image.jpg`,
   ogImageWidth: 1200,
   ogImageHeight: 630,
   ogImageAlt: 'Harish A — Full Stack Software Developer Portfolio preview card',

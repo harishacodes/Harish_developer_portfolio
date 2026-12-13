@@ -104,9 +104,12 @@ export function buildJsonLd(config = seoConfig) {
             item: {
               '@type': 'SoftwareApplication',
               name: 'Food Billing Application (Street Light)',
+              description:
+                'Web-based billing application for managing food orders, generating bills, and tracking daily and monthly sales.',
               applicationCategory: 'BusinessApplication',
               operatingSystem: 'Web',
               url: 'https://streetlightbillapp.netlify.app/',
+              offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
               author: { '@id': personId },
             },
           },
@@ -116,9 +119,12 @@ export function buildJsonLd(config = seoConfig) {
             item: {
               '@type': 'SoftwareApplication',
               name: 'AI Chatbot — Gemini Powered',
+              description:
+                'Full-stack AI chatbot with HTML/Tailwind CSS frontend and Python Flask backend using the Gemini API.',
               applicationCategory: 'DeveloperApplication',
               operatingSystem: 'Web',
               url: 'https://github.com/harishacodes/Ai-Chatbot',
+              offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
               author: { '@id': personId },
             },
           },
@@ -128,9 +134,12 @@ export function buildJsonLd(config = seoConfig) {
             item: {
               '@type': 'SoftwareApplication',
               name: 'Personal Portfolio Website',
+              description:
+                'Responsive full-stack developer portfolio built with React.js, Tailwind CSS, and static SEO prerendering.',
               applicationCategory: 'WebApplication',
               operatingSystem: 'Web',
               url: `${siteUrl}/`,
+              offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
               author: { '@id': personId },
             },
           },
@@ -178,6 +187,7 @@ export function buildHeadMetaTags(config = seoConfig) {
     `<meta property="og:title" content="${escapeAttr(title)}" />`,
     `<meta property="og:description" content="${escapeAttr(description)}" />`,
     `<meta property="og:image" content="${escapeAttr(ogImage)}" />`,
+    `<meta property="og:image:type" content="image/jpeg" />`,
     `<meta property="og:image:width" content="${ogImageWidth}" />`,
     `<meta property="og:image:height" content="${ogImageHeight}" />`,
     `<meta property="og:image:alt" content="${escapeAttr(ogImageAlt)}" />`,

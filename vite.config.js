@@ -6,7 +6,7 @@ function seoHeadPlugin() {
   return {
     name: 'seo-head-inject',
     transformIndexHtml(html) {
-      let updated = html.replace(/https:\/\/YOUR-DOMAIN\.vercel\.app/g, seoConfig.siteUrl)
+      let updated = html.replace(/https:\/\/harish-developer-portfolio-sigma\.vercel\.app/g, seoConfig.siteUrl)
       if (seoConfig.googleSiteVerification) {
         updated = updated.replace(
           '</head>',
