@@ -163,7 +163,6 @@ export function buildHeadMetaTags(config = seoConfig) {
   const lines = [
     `<title>${escapeHtml(title)}</title>`,
     `<meta name="description" content="${escapeAttr(description)}" />`,
-    ...(keywords ? [`<meta name="keywords" content="${escapeAttr(keywords)}" />`] : []),
     `<meta name="author" content="${escapeAttr(author)}" />`,
     `<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />`,
     `<meta name="theme-color" content="${escapeAttr(themeColor)}" />`,
@@ -172,7 +171,7 @@ export function buildHeadMetaTags(config = seoConfig) {
     `<link rel="manifest" href="/site.webmanifest" />`,
     '',
     '<!-- Open Graph / Social Sharing -->',
-    `<meta property="og:type" content="profile" />`,
+    `<meta property="og:type" content="website" />`,
     `<meta property="og:site_name" content="${escapeAttr(siteName)}" />`,
     `<meta property="og:locale" content="${escapeAttr(locale)}" />`,
     `<meta property="og:url" content="${escapeAttr(siteUrl)}/" />`,

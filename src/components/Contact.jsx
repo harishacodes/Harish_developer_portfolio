@@ -13,6 +13,7 @@ const LINKS = [
 
 export default function Contact() {
   const [form, setForm]     = useState({ from_name:'', from_email:'', subject:'', message:'' })
+  const [errors, setErrors] = useState({})
   const [sending, setSending] = useState(false)
   const [toast, setToast]   = useState({ show:false, type:'', msg:'' })
 
@@ -21,14 +22,35 @@ export default function Contact() {
     setTimeout(() => setToast({ show:false, type:'', msg:'' }), 4000)
   }
 
-  const onChange = e => setForm({ ...form, [e.target.name]: e.target.value })
+  const onChange = e => {
+    const { name, value } = e.target
+    setForm(prev => ({ ...prev, [name]: value }))
+    if (errors[name]) {
+      setErrors(prev => ({ ...prev, [name]: '' }))
+    }
+  }
+
+  const validate = () => {
+    const next = {}
+    if (!form.from_name.trim()) next.from_name = 'Please enter your name.'
+    if (!form.from_email.trim()) {
+      next.from_email = 'Please enter your email address.'
+    } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.from_email.trim())) {
+      next.from_email = 'Please enter a valid email address.'
+    }
+    if (!form.message.trim()) next.message = 'Please enter your message.'
+    return next
+  }
 
   const onSend = async (e) => {
     e?.preventDefault()
-    if (!form.from_name || !form.from_email || !form.message) {
+    const nextErrors = validate()
+    if (Object.keys(nextErrors).length > 0) {
+      setErrors(nextErrors)
       return showToast('error', '⚠ Fill all required fields!')
     }
 
+    setErrors({})
     setSending(true)
 
     try {
@@ -94,11 +116,37 @@ export default function Contact() {
           <div className="f-row">
             <div className="f-group">
               <label htmlFor="contact-name" className="f-label">Your Name</label>
-              <input id="contact-name" name="from_name" type="text" autoComplete="name" required value={form.from_name} onChange={onChange} className="f-input" placeholder="Your Name" />
+              <input
+                id="contact-name"
+                name="from_name"
+                type="text"
+                autoComplete="name"
+                required
+                aria-invalid={Boolean(errors.from_name)}
+                aria-describedby={errors.from_name ? 'contact-name-error' : undefined}
+                value={form.from_name}
+                onChange={onChange}
+                className="f-input"
+                placeholder="Your Name"
+              />
+              {errors.from_name && <span id="contact-name-error" className="f-error">{errors.from_name}</span>}
             </div>
             <div className="f-group">
               <label htmlFor="contact-email" className="f-label">Your Email</label>
-              <input id="contact-email" name="from_email" type="email" autoComplete="email" required value={form.from_email} onChange={onChange} className="f-input" placeholder="you@example.com" />
+              <input
+                id="contact-email"
+                name="from_email"
+                type="email"
+                autoComplete="email"
+                required
+                aria-invalid={Boolean(errors.from_email)}
+                aria-describedby={errors.from_email ? 'contact-email-error' : undefined}
+                value={form.from_email}
+                onChange={onChange}
+                className="f-input"
+                placeholder="you@example.com"
+              />
+              {errors.from_email && <span id="contact-email-error" className="f-error">{errors.from_email}</span>}
             </div>
           </div>
           <div className="f-group">
@@ -107,7 +155,18 @@ export default function Contact() {
           </div>
           <div className="f-group">
             <label htmlFor="contact-message" className="f-label">Message</label>
-            <textarea id="contact-message" name="message" required value={form.message} onChange={onChange} className="f-textarea" placeholder="Hi Harish, I'd like to..." />
+            <textarea
+              id="contact-message"
+              name="message"
+              required
+              aria-invalid={Boolean(errors.message)}
+              aria-describedby={errors.message ? 'contact-message-error' : undefined}
+              value={form.message}
+              onChange={onChange}
+              className="f-textarea"
+              placeholder="Hi Harish, I'd like to..."
+            />
+            {errors.message && <span id="contact-message-error" className="f-error">{errors.message}</span>}
           </div>
           <button type="submit" className="btn-send" disabled={sending}>
             <span>{sending ? 'Sending...' : 'Send Message'}</span>

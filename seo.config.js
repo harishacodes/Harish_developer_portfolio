@@ -17,19 +17,17 @@ const vercelHost =
 
 const rawSiteUrl =
   (typeof process !== 'undefined' && process.env?.VITE_SITE_URL) ||
-  (vercelHost ? `https://${vercelHost}` : 'https://YOUR_PRODUCTION_DOMAIN');
+  (vercelHost ? `https://${vercelHost}` : 'https://YOUR-DOMAIN.vercel.app');
 
 export const SITE_URL = rawSiteUrl.replace(/\/+$/, '');
 
 export const seoConfig = {
   siteUrl: SITE_URL,
-  isPlaceholderDomain: SITE_URL.includes('YOUR_PRODUCTION_DOMAIN'),
+  isPlaceholderDomain: SITE_URL.includes('YOUR-DOMAIN.vercel.app'),
   siteName: 'Harish A — Full Stack Developer Portfolio',
   title: 'Harish A — Full Stack Developer | React.js & Python',
   description:
     'Portfolio of Harish A, MCA student and Full Stack Software Developer building React.js, JavaScript, Python, Flask, Node.js, and AI web applications.',
-  keywords:
-    'Harish A, Full Stack Developer, React.js Developer, Frontend Developer, Web Developer Portfolio, JavaScript Developer, Python Developer, Flask, Node.js, MCA Student Developer, AI Projects',
   author: 'Harish A',
   locale: 'en_IN',
   themeColor: '#060608',

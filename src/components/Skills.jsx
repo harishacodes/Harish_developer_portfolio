@@ -122,9 +122,9 @@ export default function Skills() {
         {current.skills.map(s => <RingCard key={s.name} {...s} animate={animate} />)}
       </div>
 
-      <div className="tech-cloud" role="list" aria-label="All technologies">
-        {PILLS.map(p => <span key={p} role="listitem" className="tc-pill">{p}</span>)}
-      </div>
+      <ul className="tech-cloud" aria-label="All technologies" style={{ listStyle: 'none' }}>
+        {PILLS.map(p => <li key={p} className="tc-pill">{p}</li>)}
+      </ul>
     </section>
   )
 }

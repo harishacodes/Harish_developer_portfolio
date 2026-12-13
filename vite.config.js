@@ -1,13 +1,25 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import seoConfig from './seo.config.js'
-import { buildHeadMetaTags } from './scripts/seo-helpers.mjs'
 
 function seoHeadPlugin() {
   return {
     name: 'seo-head-inject',
     transformIndexHtml(html) {
-      return html.replace('<!-- SEO_HEAD_PLACEHOLDER -->', buildHeadMetaTags(seoConfig))
+      let updated = html.replace(/https:\/\/YOUR-DOMAIN\.vercel\.app/g, seoConfig.siteUrl)
+      if (seoConfig.googleSiteVerification) {
+        updated = updated.replace(
+          '</head>',
+          `  <meta name="google-site-verification" content="${seoConfig.googleSiteVerification}" />\n  </head>`
+        )
+      }
+      if (seoConfig.ga4MeasurementId) {
+        updated = updated.replace(
+          '</head>',
+          `  <script async src="https://www.googletagmanager.com/gtag/js?id=${seoConfig.ga4MeasurementId}"></script>\n    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${seoConfig.ga4MeasurementId}');</script>\n  </head>`
+        )
+      }
+      return updated
     },
   }
 }

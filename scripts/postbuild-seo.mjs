@@ -72,7 +72,7 @@ async function run() {
   console.log(`[SEO] Generated robots.txt & sitemap.xml for ${seoConfig.siteUrl}`);
   console.log(`[SEO] Prerendered dist/index.html (${Buffer.byteLength(html, 'utf8')} bytes)`);
   if (seoConfig.isPlaceholderDomain) {
-    console.warn('[SEO] NOTE: Using placeholder domain YOUR_PRODUCTION_DOMAIN. Set VITE_SITE_URL on Vercel or update seo.config.js before going live.');
+    console.warn('[SEO] NOTE: Using placeholder domain YOUR-DOMAIN.vercel.app. Set VITE_SITE_URL on Vercel or update seo.config.js before going live.');
   }
 }
 

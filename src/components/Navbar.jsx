@@ -1,6 +1,6 @@
 export default function Navbar({ theme, toggleTheme }) {
   return (
-    <nav aria-label="Primary navigation">
+    <nav className="primary-nav" aria-label="Primary navigation">
       <a href="#hero" className="active">Home</a>
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
@@ -12,6 +12,7 @@ export default function Navbar({ theme, toggleTheme }) {
         type="button"
         onClick={toggleTheme}
         aria-label={theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'}
+        aria-pressed={theme === 'light'}
         className="theme-toggle"
       >
         {theme === 'dark' ? '☀️' : '🌙'}
