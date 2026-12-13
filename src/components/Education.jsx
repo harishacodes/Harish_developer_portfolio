@@ -41,7 +41,7 @@ export default function Education() {
             <div style={{ display:'flex', flexDirection:'column', gap:'13px', marginTop:'4px' }}>
               {[
                 { href:'https://github.com/harishacodes', icon:'⌥', label:'github.com/harishacodes', external:true },
-                { href:'https://www.linkedin.com/in/harish-a-496753305/', icon:'in', label:'linkedin.com/in/harish-a', external:true },
+                { href:'https://www.linkedin.com/in/harishcodes07/', icon:'in', label:'linkedin.com/in/harishcodes07', external:true },
                 { href:'#hero', icon:'🌐', label:'Harish A (Portfolio)', external:false },
               ].map(l => (
                 <a

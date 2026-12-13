@@ -38,7 +38,7 @@ export const seoConfig = {
   resumePath: '/Harish_Resume.pdf',
   person: {
     name: 'Harish A',
-    alternateName: ['Harish', 'harish', 'Harish A Developer', 'Harishcodes', 'harishacodes'],
+    alternateName: ['Harish', 'harish', 'Harish A Developer', 'Harishcodes', 'harishacodes', 'harishcodes07'],
     jobTitle: 'Full Stack Software Developer',
     email: 'harishcodes07@gmail.com',
     telephone: '+91-6380240413',
@@ -49,7 +49,7 @@ export const seoConfig = {
       countryName: 'India',
     },
     github: 'https://github.com/harishacodes',
-    linkedin: 'https://www.linkedin.com/in/harish-a-496753305/',
+    linkedin: 'https://www.linkedin.com/in/harishcodes07/',
     education: [
       {
         name: 'Hindusthan College of Arts and Science',

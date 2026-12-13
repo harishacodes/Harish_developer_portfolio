@@ -214,7 +214,7 @@ export default function Hero() {
         <a href="/Harish_Resume.pdf" download="Harish_Resume.pdf" className="btn btn-primary">Download Resume</a>
         <a href="#contact" className="btn btn-outline">Hire Me</a>
         <a href="https://github.com/harishacodes" target="_blank" rel="noopener noreferrer" className="btn btn-outline">GitHub ↗</a>
-        <a href="https://www.linkedin.com/in/harish-a-496753305/" target="_blank" rel="noopener noreferrer" className="btn btn-outline">LinkedIn ↗</a>
+        <a href="https://www.linkedin.com/in/harishcodes07/" target="_blank" rel="noopener noreferrer" className="btn btn-outline">LinkedIn ↗</a>
       </div>
       <div className="hero-scroll" aria-hidden="true">
         <span>Scroll Down</span>

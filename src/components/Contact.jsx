@@ -7,7 +7,7 @@ const PUBLIC_KEY  = 'ZNL_BI0y1TVRh0-Xn'
 const LINKS = [
   { href:'mailto:harishcodes07@gmail.com', icon:'✉',  label:'harishcodes07@gmail.com' },
   { href:'tel:+916380240413',              icon:'📱', label:'+91-6380240413' },
-  { href:'https://www.linkedin.com/in/harish-a-496753305/', icon:'in', label:'linkedin.com/in/harish-a', blank:true },
+  { href:'https://www.linkedin.com/in/harishcodes07/', icon:'in', label:'linkedin.com/in/harishcodes07', blank:true },
   { href:'https://github.com/harishacodes',   icon:'⌥', label:'github.com/harishacodes',   blank:true },
 ]
 
