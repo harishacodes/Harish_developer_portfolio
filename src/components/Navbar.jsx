@@ -58,7 +58,7 @@ export default function Navbar({ theme, toggleTheme }) {
     <header ref={headerRef} className="site-header">
       <div className="header-inner">
         <a href="#hero" className="nav-brand" onClick={() => setMenuOpen(false)}>
-          HARISH<span>.A</span>
+          HARISH <span>A</span>
         </a>
 
         <nav className="primary-nav" aria-label="Primary navigation">

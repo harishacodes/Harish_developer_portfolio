@@ -118,8 +118,8 @@ export default function App() {
   return (
     <>
       <SEO
-        title="Harish A — Full Stack Developer | React.js & Python"
-        description="Portfolio of Harish A, MCA student and Full Stack Software Developer building React.js, JavaScript, Python, Flask, Node.js, and AI web applications."
+        title="Harish A — Full Stack Software Developer Portfolio"
+        description="Harish A — Full Stack Software Developer & MCA student from India. Portfolio showcasing React.js, JavaScript, Python, Flask, Node.js, and AI web apps."
         type="website"
       />
       <a href="#main-content" className="skip-link">Skip to main content</a>

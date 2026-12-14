@@ -18,7 +18,7 @@
       ]
     },
     {
-      "source": "/(og-image\\.jpg|og-image\\.png|favicon\\.svg|site\\.webmanifest|Harish_Resume\\.pdf)",
+      "source": "/(og-image\\.jpg|og-image\\.png|favicon\\.svg|site\\.webmanifest|HARISH_A_RESUME\\.pdf)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=86400, must-revalidate" }
       ]

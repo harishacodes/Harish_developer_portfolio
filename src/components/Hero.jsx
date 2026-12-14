@@ -338,7 +338,7 @@ export default function Hero({ theme = 'dark' }) {
       </p>
       <div className="hero-cta">
         <a href="#projects" className="btn btn-primary">View Projects</a>
-        <a href="/Harish_Resume.pdf" download="HARISH_A_RESUME.pdf" className="btn btn-primary">Download Resume</a>
+        <a href="/HARISH_A_RESUME.pdf" download="HARISH_A_RESUME.pdf" className="btn btn-primary">Download Resume</a>
         <a href="#contact" className="btn btn-outline">Hire Me</a>
         <a href="https://github.com/harishacodes" target="_blank" rel="noopener noreferrer" className="btn btn-outline">GitHub ↗</a>
         <a href="https://www.linkedin.com/in/harishcodes07/" target="_blank" rel="noopener noreferrer" className="btn btn-outline">LinkedIn ↗</a>

@@ -24,10 +24,10 @@ export const SITE_URL = rawSiteUrl.replace(/\/+$/, '');
 export const seoConfig = {
   siteUrl: SITE_URL,
   isPlaceholderDomain: false,
-  siteName: 'Harish A — Full Stack Developer Portfolio',
-  title: 'Harish A — Full Stack Developer | React.js & Python',
+  siteName: 'Harish A',
+  title: 'Harish A — Full Stack Software Developer Portfolio',
   description:
-    'Portfolio of Harish A, MCA student and Full Stack Software Developer building React.js, JavaScript, Python, Flask, Node.js, and AI web applications.',
+    'Harish A — Full Stack Software Developer & MCA student from India. Portfolio showcasing React.js, JavaScript, Python, Flask, Node.js, and AI web apps.',
   author: 'Harish A',
   locale: 'en_IN',
   themeColor: '#060608',
@@ -35,10 +35,10 @@ export const seoConfig = {
   ogImageWidth: 1200,
   ogImageHeight: 630,
   ogImageAlt: 'Harish A — Full Stack Software Developer Portfolio preview card',
-  resumePath: '/Harish_Resume.pdf',
+  resumePath: '/HARISH_A_RESUME.pdf',
   person: {
     name: 'Harish A',
-    alternateName: ['Harish', 'harish', 'Harish A Developer', 'Harishcodes', 'harishacodes', 'harishcodes07'],
+    alternateName: ['Harish A Portfolio', 'Harish A Developer', 'Harish', 'harish', 'Harishcodes', 'harishacodes', 'harishcodes07'],
     jobTitle: 'Full Stack Software Developer',
     email: 'harishcodes07@gmail.com',
     telephone: '+91-6380240413',

@@ -9,7 +9,7 @@ export default function Footer() {
         <a href="#experience">Experience</a>
         <a href="#edu-cert">Education</a>
         <a href="#contact">Contact</a>
-        <a href="/Harish_Resume.pdf" download="Harish_Resume.pdf">Resume</a>
+        <a href="/HARISH_A_RESUME.pdf" download="HARISH_A_RESUME.pdf">Resume</a>
       </nav>
       <p>
         Designed &amp; Built by <span>HARISH A</span> — Full Stack Developer · © 2026
