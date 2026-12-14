@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from 'react'
+import Tilt3D from './Tilt3D'
 
 const CIRC = 2 * Math.PI * 42
 
@@ -42,7 +43,7 @@ const PILLS = ['HTML','CSS','JavaScript','React.js','Tailwind CSS','Bootstrap','
 function RingCard({ icon, name, sub, pct, cls, animate }) {
   const offset = animate ? CIRC - (pct / 100) * CIRC : CIRC
   return (
-    <div className={`ring-card ${cls}`}>
+    <Tilt3D className={`ring-card ${cls}`} maxTilt={9} scale={1.03}>
       <div className="ring-wrap">
         <svg className="ring-svg" viewBox="0 0 96 96" aria-hidden="true">
           <circle className="ring-track" cx="48" cy="48" r="42" />
@@ -62,7 +63,7 @@ function RingCard({ icon, name, sub, pct, cls, animate }) {
       </div>
       <h3 className="ring-name" style={{ fontWeight: 400 }}>{name}</h3>
       <div className="ring-sub">{sub}</div>
-    </div>
+    </Tilt3D>
   )
 }
 

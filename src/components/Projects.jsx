@@ -1,6 +1,7 @@
 import portfolioImg from '../assets/portfolio.jpg'
 import chatbotImg from '../assets/Ai-chatbot.jpg'
 import expenseImg from '../assets/Hotel-bill.jpg'
+import Tilt3D from './Tilt3D'
 
 const PROJECTS = [
   {
@@ -85,7 +86,7 @@ export default function Projects() {
           const isLiveExternal = p.live.startsWith('http')
           const isCodeExternal = p.code.startsWith('http')
           return (
-            <article key={p.name} className={`project-card ${p.cls}`}>
+            <Tilt3D as="article" key={p.name} className={`project-card ${p.cls}`} maxTilt={6} scale={1.015}>
 
               <div className="p-thumb">
                 {p.thumb
@@ -140,7 +141,7 @@ export default function Projects() {
                 </div>
               </div>
 
-            </article>
+            </Tilt3D>
           )
         })}
       </div>

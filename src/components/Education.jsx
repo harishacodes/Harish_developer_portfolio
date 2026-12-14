@@ -49,9 +49,7 @@ export default function Education() {
                   href={l.href}
                   target={l.external ? '_blank' : undefined}
                   rel={l.external ? 'noopener noreferrer' : undefined}
-                  style={{ textDecoration:'none', color:'var(--white)', fontSize:'12.5px', transition:'color .2s', display:'inline-flex', alignItems:'center', gap:'8px', minHeight:'32px' }}
-                  onMouseOver={e => e.currentTarget.style.color='var(--cyan)'}
-                  onMouseOut={e => e.currentTarget.style.color='var(--white)'}
+                  className="edu-profile-link"
                 ><span aria-hidden="true">{l.icon}</span>{l.label}</a>
               ))}
             </div>

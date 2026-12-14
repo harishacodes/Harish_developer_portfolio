@@ -171,6 +171,15 @@
       href="/fonts/bebas-neue-400-latin.woff2"
       crossorigin
     />
+    <script>
+      try {
+        if (localStorage.getItem('portfolio-theme') === 'light') {
+          document.documentElement.classList.add('light');
+          var tm = document.querySelector('meta[name="theme-color"]');
+          if (tm) tm.setAttribute('content', '#f4f6fb');
+        }
+      } catch (e) {}
+    </script>
   </head>
   <body>
     <div id="root"></div>

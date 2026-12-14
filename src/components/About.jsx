@@ -1,4 +1,5 @@
 import profileImg from '../assets/Harishimg.jpg'
+import Tilt3D from './Tilt3D'
 
 export default function About() {
   return (
@@ -28,7 +29,7 @@ export default function About() {
             <div className="profile-status" aria-hidden="true"></div>
           </div>
 
-          <div className="about-terminal">
+          <Tilt3D className="about-terminal" maxTilt={5} scale={1.01}>
             <div className="t-bar">
               <div className="t-dot" aria-hidden="true"></div>
               <div className="t-dot" aria-hidden="true"></div>
@@ -49,7 +50,7 @@ export default function About() {
               {'\n}\n'}
               <span style={{ color:'var(--cyan)' }} aria-hidden="true">█</span>
             </pre>
-          </div>
+          </Tilt3D>
         </div>
 
         {/* Right: Text */}
