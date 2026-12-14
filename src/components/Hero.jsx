@@ -101,7 +101,7 @@ export default function Hero({ theme = 'dark' }) {
       const h = section.clientHeight || window.innerHeight
       W = c.width = w
       H = c.height = h
-      const count = w < 768 ? 22 : 46
+      const count = w < 768 ? 16 : 36
       pts = Array.from({ length: count }, () => ({
         x: (Math.random() - 0.5) * w * 1.15,
         y: (Math.random() - 0.5) * h * 1.15,
@@ -286,8 +286,8 @@ export default function Hero({ theme = 'dark' }) {
     }
 
     const idleId = typeof window.requestIdleCallback === 'function'
-      ? window.requestIdleCallback(scheduleStart, { timeout: 500 })
-      : setTimeout(scheduleStart, 200)
+      ? window.requestIdleCallback(scheduleStart, { timeout: 1400 })
+      : setTimeout(scheduleStart, 900)
 
     return () => {
       cancelled = true
@@ -338,7 +338,7 @@ export default function Hero({ theme = 'dark' }) {
       </p>
       <div className="hero-cta">
         <a href="#projects" className="btn btn-primary">View Projects</a>
-        <a href="/Harish_Resume.pdf" download="Harish_Resume.pdf" className="btn btn-primary">Download Resume</a>
+        <a href="/Harish_Resume.pdf" download="HARISH_A_RESUME.pdf" className="btn btn-primary">Download Resume</a>
         <a href="#contact" className="btn btn-outline">Hire Me</a>
         <a href="https://github.com/harishacodes" target="_blank" rel="noopener noreferrer" className="btn btn-outline">GitHub ↗</a>
         <a href="https://www.linkedin.com/in/harishcodes07/" target="_blank" rel="noopener noreferrer" className="btn btn-outline">LinkedIn ↗</a>
